@@ -1,4 +1,3 @@
-Welcome to the kb wiki!
 ## Guides
 - [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
 - [golang](https://github.com/voedger/kb/issues/11)
