@@ -1,10 +1,6 @@
 ## Guides
-- [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
-- [golang](https://github.com/voedger/kb/issues/11)
-- [go package structure](https://github.com/voedger/kb/issues/45)
-- [Voedger MIT license boilerplate](https://github.com/voedger/kb/issues/44)
-- [Path Structure](https://github.com/voedger/kb/issues/41)
-- [URL Structure](https://github.com/voedger/kb/issues/35)
+
+Ref. https://github.com/voedger/voedger/wiki#guides
 
 ## Key Labels
 
